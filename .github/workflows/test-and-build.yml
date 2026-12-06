@@ -30,6 +30,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+      - name: Donation check classifier tests
+        run: node --test scripts/classify-donation-response.test.cjs
       - name: Setup Python
         uses: actions/setup-python@v7
         with:
